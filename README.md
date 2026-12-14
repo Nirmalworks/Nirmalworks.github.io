@@ -9,7 +9,7 @@ Personal homepage. Static HTML, no build step.
 4. The site appears at https://nirmalworks.github.io/ within a minute or two.
 
 ## Front-page loops
-Each thumbnail is a short silent video (`thumb-*.mp4`) that autoplays and loops. To replace one, send a short clip and it can be regenerated.
+Each thumbnail is a short silent video (`thumb-*.mp4`) that autoplays and loops. To replace one, run `./make_thumbs.sh` (see the usage notes at the top of the script).
 
 ## Demo videos
 The video links point to Google Drive. Set each file to "Anyone with the link can view" so visitors can play it.
